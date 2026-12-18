@@ -15,7 +15,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Main Container */
 .container {
     width: 100%;
     max-width: 850px;
@@ -29,7 +28,6 @@ body {
     z-index: 2;
 }
 
-/* Header */
 header h1 {
     font-size: 32px;
     margin-bottom: 12px;
@@ -42,13 +40,12 @@ header p {
 }
 
 header::after {
-    content: "🎄  ✨  🎄";
+    content: "🎄  🎁  🎄";
     display: block;
     font-size: 22px;
     margin-top: 18px;
 }
 
-/* Gallery */
 .gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -111,13 +108,12 @@ footer {
 }
 
 footer::after {
-    content: " ✨ Merry Christmas! 🎄";
+    content: " Merry Christmas! 🎄🎄🎄";
     display: block;
     margin-top: 10px;
     color: #f2c879;
 }
 
-/* Photo Modal */
 .photo-modal {
     display: none;
     position: fixed;
@@ -146,7 +142,6 @@ footer::after {
     cursor: pointer;
 }
 
-/* Letter Modal */
 .letter-modal {
     display: none;
     position: fixed;
