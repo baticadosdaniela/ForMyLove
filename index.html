@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Our Christmas Memories ❤️</h1>
+            <p>Every picture tells a story of us. 🎄</p>
+        </header>
+
+        <section class="gallery">
+            <img src="images/image1.jpg" alt="Our Photo 1" onclick="showPhoto(this.src)">
+            <img src="images/image2.jpg" alt="Our Photo 2" onclick="showPhoto(this.src)">
+            <img src="images/image3.jpg" alt="Our Photo 3" onclick="showPhoto(this.src)">
+            <img src="images/image4.jpg" alt="Our Photo 4" onclick="showPhoto(this.src)">
+        </section>
+
+        <section class="letter-section">
+            <h2>A Little Surprise for You 💌</h2>
+
+            <div class="envelope" onclick="openLetter()">
+                <div class="envelope-icon">💌</div>
+                <p>Click to open</p>
+            </div>
+        </section>
+
+        <footer>
+            Made with love ❤️
+        </footer>
+
+    </div>
+
+    <!-- Enlarged Photo -->
+    <div class="photo-modal" id="photoModal" onclick="closePhoto()">
+        <span class="close">&times;</span>
+        <img id="modalImage" src="" alt="Enlarged photo">
+    </div>
+
+    <!-- Love Letter -->
+    <div class="letter-modal" id="letterModal">
+        <div class="letter-content">
+            <span class="close" onclick="closeLetter()">&times;</span>
+
+            <h2>To My Love ❤️</h2>
+
+            <p>
+                Merry Christmas, my love! 🎄❤️
+                <br><br>
+                I just want to remind you how special you are to me.
+                Thank you for all the memories, happiness, and little
+                moments that make everything more meaningful.
+                <br><br>
+                I hope we continue making more beautiful memories
+                together. You will always be someone special to me.
+                <br><br>
+                I love you! ❤️
+            </p>
+
+            <h3>Forever yours, ❤️</h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
